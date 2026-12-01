@@ -1,4 +1,4 @@
-## 01. Easiest Solution 🚀 || Beginner friendly 🫡💪🏻 || C++ & Java
+## 01. Easiest Solution| Java
 
 The problem can be found at the following link: [Question Link](https://www.geeksforgeeks.org/problems/1s-surrounded-by-0s/1)
 
